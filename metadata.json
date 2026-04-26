@@ -1,0 +1,5 @@
+{
+  "name": "Local Pips",
+  "description": "A hyperlocal community app to stay informed and communicate with your neighbors within a 5-10 km radius.",
+  "requestFramePermissions": ["geolocation"]
+}
